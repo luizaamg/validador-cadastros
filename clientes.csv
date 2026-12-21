@@ -1,0 +1,11 @@
+id;razao_social;tipo_entidade;cnpj;email;telefone;etapa_comercial;ultimo_contato
+1;TechSul Soluções Ltda;Cliente Privado;12.345.678/0001-95;COMERCIAL@TECHSUL.COM.BR;(11) 98765-4321;Prospecção;2026-12-15
+2;Prefeitura Municipal de Vale Verde;Órgão Público;23456789000195;licitacao@valeverde.gov.br;3133445566;Licitação;2026-12-10
+3;Construtora Horizonte S.A.;Cliente Privado;34.567.890/0001-30;contato@horizonte.com.br;21998877665;Pós-vendas;2026-12-18
+4;Secretaria Estadual de Educação;Órgão Público;45.678.901/0001-75;compras@educacao.sp.gov.br;(11) 3214-5678;Licitação;2026-10-15
+5;Indústria Metalúrgica Nova Era Ltda;Cliente Privado;56789012000100;vendas@novaera.ind.br;41991234567;Pós-vendas;2026-11-01
+6;Hospital Regional do Norte;Órgão Público;67.890.123/0001-00;suprimentos@hrn.gov.br;(62) 3201-9000;Licitação;2026-12-12
+7;TechSul Filial Centro;Cliente Privado;12345678000195;filial@techsul.com.br;(11) 98765-0000;Prospecção;2026-12-14
+8;Comércio Atacadista Estrela;Cliente Privado;78.901.234/0001-05;;(48) 99988-7766;Prospecção;2026-12-16
+9;Autarquia de Água e Esgoto;Órgão Público;89.012.345/0001-79;atendimento.autarquia.gov.br;(71) 3344-5566;Pós-vendas;2026-12-17
+10;Distribuidora Campos Gerais;Cliente Privado;67.890.123/0001-16;contato@camposgerais.com.br;119888;Prospecção;2026-12-19
