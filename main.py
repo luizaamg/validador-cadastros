@@ -283,7 +283,12 @@ def gerar_planilha(cadastros, resumo, caminho_saida):
 
 
 def main():
-    cadastros = validar_cadastros("clientes.csv")
+    try:
+        cadastros = validar_cadastros("clientes.csv")
+    except FileNotFoundError:
+        print("Erro: arquivo clientes.csv nao encontrado na pasta atual.")
+        return
+
     resumo = calcular_resumo(cadastros)
 
     print("Resumo da validacao de cadastros:")
@@ -293,8 +298,11 @@ def main():
     print(f"- Duplicados: {resumo['duplicados']}")
     print(f"- Precisando de follow-up: {resumo['followup']}")
 
-    gerar_planilha(cadastros, resumo, "relatorio_cadastros.xlsx")
-    print("Planilha relatorio_cadastros.xlsx gerada com sucesso.")
+    try:
+        gerar_planilha(cadastros, resumo, "relatorio_cadastros.xlsx")
+        print("Planilha relatorio_cadastros.xlsx gerada com sucesso.")
+    except PermissionError:
+        print("Erro: feche o arquivo relatorio_cadastros.xlsx antes de gerar novamente.")
 
 
 if __name__ == "__main__":
